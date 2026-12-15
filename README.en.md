@@ -26,4 +26,4 @@ Currently learning: Russian · Chinese
 
 ## Interests
 
-Game development · Character design · 3D modeling · Creative writing · Pixel design · App development
+Music · Digital illustration · Video editing · Content creation · Crochet · Baking
