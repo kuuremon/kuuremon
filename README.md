@@ -1,8 +1,10 @@
 # Remonity
 
-Third-year student at Hannan University, Faculty of Integrated Informatics.
-Indonesian international student in Japan.
-Currently working on metaverse development team project.
+**日本語** | [English](https://github.com/kuuremon/kuuremon/blob/main/README.en.md)
+
+阪南大学 総合情報学部 総合情報学科 3年。
+日本に留学しているインドネシア出身の学生です。
+現在はゼミのチームでメタバース開発に取り組んでいます。
 
 ## Tech Stack
 
@@ -10,19 +12,18 @@ Currently working on metaverse development team project.
 
 ## Projects
 
-| Project | Stack | Description |
+| プロジェクト | 技術 | 内容 |
 |---|---|---|
-| [CyonnaApp](https://github.com/kuuremon/CyonnaApp) | Godot · C# | Pixel mindmap-based studying app. |
-| StudyKays *(private)* | Tauri · HTML | Pixel style study app with pomodoro and sprite dress-up. |
-| student-agent *(private)* | Python | Tool for students. |
-| YuminVillage Metaverse *(private)* | Unity · C# · MagicOnion | Multiplayer metaverse built by our lab. I built a house with horror gimmicks — darkness timer, puzzle locks, teleport portals. |
-
+| [CyonnaApp](https://github.com/kuuremon/CyonnaApp) | Godot · C# | ドット絵のマインドマップで学習するアプリ。 |
+| StudyKays *(非公開)* | Tauri · HTML | ポモドーロタイマーと着せ替えのある、ドット絵の勉強記録アプリ。 |
+| student-agent *(非公開)* | Python | 学生向けのツール。 |
+| YuminVillage Metaverse *(非公開)* | Unity · C# · MagicOnion | ゼミで制作しているマルチプレイのメタバース。暗転タイマー・鍵の謎解き・テレポートなど、ホラーギミックのある家を担当。 |
 
 ## Languages
 
-Japanese (JLPT N1) · English · Indonesian
-Currently learning: Russian · Chinese
+日本語（JLPT N1）・English・Bahasa Indonesia
+学習中：ロシア語・中国語
 
 ## Interests
 
-Game development · Character design · 3D modeling · Creative writing ・ Pixel design ・ App development
+ゲーム開発 ・ キャラクターデザイン ・ 3Dモデリング ・ 創作 ・ ドット絵 ・ アプリ開発
